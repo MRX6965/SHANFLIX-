@@ -42,13 +42,7 @@ const VIDEO_SERVERS = [
     tv: (id,s,e) => `https://videasy.xyz/videasy-player/tv/${id}/${s}/${e}` },
   { id:'vidfast',    name:'Server 6 (VidFast)',
     movie: id => `https://vidfast.vc/movie/${id}`,
-    tv: (id,s,e) => `https://vidfast.vc/tv/${id}/${s}/${e}` },
-  { id:'binge',      name:'Server 7 (Binge)',
-    movie: id => `https://bingeapi.com/movie/${id}`,
-    tv: (id,s,e) => `https://bingeapi.com/tv/${id}/${s}/${e}` },
-  { id:'multiembed', name:'SHANFLIX SERVER',
-    movie: id => `https://multiembed.mov/?video_id=${id}&tmdb=1`,
-    tv: (id,s,e) => `https://multiembed.mov/?video_id=${id}&tmdb=1&s=${s}&e=${e}` }
+    tv: (id,s,e) => `https://vidfast.vc/tv/${id}/${s}/${e}` }
 ];
 
 /* ============================================================
