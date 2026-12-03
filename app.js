@@ -37,10 +37,7 @@ const VIDEO_SERVERS = [
   { id:'vidnest',    name:'Server 4 (VidNest)',
     movie: id => `https://vidnest.fun/movie/${id}`,
     tv: (id,s,e) => `https://vidnest.fun/tv/${id}/${s}/${e}` },
-  { id:'videasy',    name:'Server 5 (Videasy)',
-    movie: id => `https://videasy.xyz/videasy-player/movie/${id}`,
-    tv: (id,s,e) => `https://videasy.xyz/videasy-player/tv/${id}/${s}/${e}` },
-  { id:'vidfast',    name:'Server 6 (VidFast)',
+  { id:'vidfast',    name:'Server 5 (VidFast)',
     movie: id => `https://vidfast.vc/movie/${id}`,
     tv: (id,s,e) => `https://vidfast.vc/tv/${id}/${s}/${e}` }
 ];
