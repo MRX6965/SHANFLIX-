@@ -25,15 +25,30 @@ async function tmdbFetch(endpoint, params = {}) {
    VIDEO SERVERS
    ============================================================ */
 const VIDEO_SERVERS = [
-  { id:'vidlink',   name:'Server 1 (VidLink)',
+  { id:'vidlink',    name:'Server 1 (VidLink)',
     movie: id => `https://vidlink.pro/movie/${id}`,
     tv: (id,s,e) => `https://vidlink.pro/tv/${id}/${s}/${e}` },
-  { id:'vidrift',   name:'Server 2 (VidRift)',
+  { id:'vidrift',    name:'Server 2 (VidRift)',
     movie: id => `https://embed.vidrift.net/embed/movie/${id}`,
     tv: (id,s,e) => `https://embed.vidrift.net/embed/tv/${id}/${s}/${e}` },
-  { id:'vidsync',   name:'Server 3 (VidSync)',
+  { id:'vidsync',    name:'Server 3 (VidSync)',
     movie: id => `https://vidsync.pro/movie/${id}`,
-    tv: (id,s,e) => `https://vidsync.pro/tv/${id}/${s}/${e}` }
+    tv: (id,s,e) => `https://vidsync.pro/tv/${id}/${s}/${e}` },
+  { id:'vidnest',    name:'Server 4 (VidNest)',
+    movie: id => `https://vidnest.fun/movie/${id}`,
+    tv: (id,s,e) => `https://vidnest.fun/tv/${id}/${s}/${e}` },
+  { id:'videasy',    name:'Server 5 (Videasy)',
+    movie: id => `https://videasy.xyz/videasy-player/movie/${id}`,
+    tv: (id,s,e) => `https://videasy.xyz/videasy-player/tv/${id}/${s}/${e}` },
+  { id:'vidfast',    name:'Server 6 (VidFast)',
+    movie: id => `https://vidfast.vc/movie/${id}`,
+    tv: (id,s,e) => `https://vidfast.vc/tv/${id}/${s}/${e}` },
+  { id:'binge',      name:'Server 7 (Binge)',
+    movie: id => `https://bingeapi.com/movie/${id}`,
+    tv: (id,s,e) => `https://bingeapi.com/tv/${id}/${s}/${e}` },
+  { id:'multiembed', name:'SHANFLIX SERVER',
+    movie: id => `https://multiembed.mov/?video_id=${id}&tmdb=1`,
+    tv: (id,s,e) => `https://multiembed.mov/?video_id=${id}&tmdb=1&s=${s}&e=${e}` }
 ];
 
 /* ============================================================
